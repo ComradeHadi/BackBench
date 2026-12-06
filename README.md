@@ -460,21 +460,21 @@ flowchart LR
 | `client` | `jvmMain` | 4 | no |
 | `client` | `webMain` | 4 | no |
 | `ui` | `androidMain` | 117 | no |
-| `ui` | `commonMain` | 9351 | yes |
+| `ui` | `commonMain` | 9398 | yes |
 | `ui` | `commonTest` | 43 | test |
 | `ui` | `iosMain` | 152 | no |
 | `ui` | `jvmMain` | 16 | no |
 | `ui` | `jvmTest` | 446 | test |
 | `ui` | `webMain` | 17 | no |
-| `server` | `main` | 1501 | no |
-| `server` | `test` | 660 | test |
-| `desktopApp` | `main` | 622 | no |
+| `server` | `main` | 1526 | no |
+| `server` | `test` | 687 | test |
+| `desktopApp` | `main` | 624 | no |
 | `androidApp` | `main` | 28 | no |
 | `webApp` | `webMain` | 20 | no |
 
-**Production Kotlin:** 13,982 lines, of which **11,493 are in `commonMain`** (**82.2% shared** across
+**Production Kotlin:** 14,056 lines, of which **11,540 are in `commonMain`** (**82.1% shared** across
 Android, iOS, desktop and web). The JVM-only `:server` module and the platform entry points make up the
-rest. Test Kotlin: 2,244 lines.
+rest. Test Kotlin: 2,271 lines.
 
 Regenerate the table with the [`kotlin` command-line tool](https://kotlinlang.org/docs/command-line.html)
 (`brew install kotlin` or `sdk install kotlin`):
@@ -496,7 +496,7 @@ Android, AVFoundation on iOS), the HTTP engine, and handing text to the platform
 ```
 
 Latest local run: **49** `:core` tests and **14** `:client` tests, each passing on JVM, Android (host),
-JS and Wasm; **23** server tests, including a 150-student WebSocket load test; **6** UI tests. The iOS
+JS and Wasm; **25** server tests, including a 150-student WebSocket load test; **6** UI tests. The iOS
 test tasks (`iosSimulatorArm64Test`) need an Apple-silicon Mac.
 
 ## Troubleshooting
@@ -510,6 +510,7 @@ test tasks (`iosSimulatorArm64Test`) need an Apple-silicon Mac.
 | AI shows "Basic" | Ollama is not running or the model is not installed (`ollama list`), or no cloud key is set. Click **Check again** in Settings after fixing it. |
 | A detekt error mentions the Java version | Run Gradle on JDK 17 (installing JDK 17 is enough; the project pins it). |
 | Gradle says the yarn lock file changed | Run `./gradlew kotlinUpgradeYarnLock kotlinWasmUpgradeYarnLock` once. |
+| `AccessDeniedException` under `build/` | Some build files belong to `root`, usually after running Gradle or the IDE with `sudo`. Take them back with `sudo chown -R "$(whoami)" .` in the project folder, then build again without `sudo`. |
 | The first build is slow | Expected: it downloads dependencies and builds the web client and, for iOS, the Kotlin/Native framework. |
 
 ## Project structure
