@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#e5deff", "surface-container-low": "#191c21", "primary-container": "#4fb39a", "secondary-container": "#c58311", "on-secondary": "#452b00", "on-primary-fixed-variant": "#005142", "inverse-primary": "#006b58", "secondary-fixed": "#ffddb5", "primary-fixed": "#92f5d9", "on-secondary-fixed": "#2a1800", "error-container": "#93000a", "on-tertiary-fixed-variant": "#4633a2", "tertiary": "#c8bfff", "on-primary-container": "#004135", "tertiary-container": "#a394ff", "secondary": "#ffb956", "on-error": "#690005", "tertiary-fixed-dim": "#c8bfff", "on-surface": "#e1e2e9", "surface-dim": "#101418", "inverse-on-surface": "#2e3036", "on-secondary-fixed-variant": "#633f00", "secondary-fixed-dim": "#ffb956", "surface-bright": "#36393f", "on-primary-fixed": "#002019", "surface": "#101418", "on-tertiary-fixed": "#1a0064", "outline-variant": "#3e4945", "on-primary": "#00382d", "error": "#ffb4ab", "surface-variant": "#32353a", "surface-container": "#1d2025", "primary-fixed-dim": "#76d8be", "on-tertiary": "#2e148c", "outline": "#87938e", "on-background": "#e1e2e9", "primary": "#76d8be", "on-secondary-container": "#3d2500", "background": "#101418", "on-surface-variant": "#bdc9c4", "on-error-container": "#ffdad6", "on-tertiary-container": "#372194", "surface-container-lowest": "#0b0e13", "surface-container-highest": "#32353a", "inverse-surface": "#e1e2e9", "surface-tint": "#76d8be", "surface-container-high": "#272a2f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "space-xl": "1.75rem", "space-lg": "1.25rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": ["Newsreader"], "body-lg": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Newsreader"], "body-md": ["Inter"], "headline-lg": ["Newsreader"], "headline-md": ["Newsreader"] }, "fontSize": { "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "500" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-sm": ["19px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #101418; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.35)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="w-11 h-11 -ml-2 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/30 active:scale-95 transition-all" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex items-center gap-space-xs"><img alt="Backbench Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDh-vcliRSj4EouYPqVlXo6DMf7_EZ9AQte3jNK8Lj0zx05EqyumYZGpyr12etklYNoGdYI5QJ-HklpRAEAad0DTAIXA0T3iXlHLnss1DNsu0xVpA8K4rAWURncHHXRtmfs-tjjcTrC7ndiTF7ZgwYv7CHsV8ycNoOJomBMuBHB__Lqlc_Tdkql2He-2NeVaHD7_KdyMg3WAnN-I14fKtBo_BcrMyjD6hvQx6UUUnM99A"/><h1 class="font-headline-sm text-headline-sm text-on-surface font-medium truncate max-w-[150px]">Ask Question</h1></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-variant/40 text-on-surface text-label-md font-label-md"><span class="material-symbols-outlined text-[15px] text-on-surface-variant">lock</span><span>Anonymous</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full max-w-[480px] mx-auto px-margin pt-20 pb-safe bg-surface"><div class="flex flex-col w-full relative -mx-margin px-margin pb-6 overflow-hidden">
+<!-- Dimmed Under-Layer / Simulated Previous Questions Tab Context -->
+<div aria-hidden="true" class="opacity-20 pointer-events-none select-none blur-[2px] flex flex-col gap-space-md mb-2">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">CS 201 · Active Discussion</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">48 seated</span>
+</div>
+<!-- Background Mock Card 1 -->
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary">Slide 14 · Call Stacks</span>
+<span class="font-label-sm text-label-sm text-outline">3m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Can we get a stack overflow if tail recursion isn't optimized by the runtime compiler?</p>
+<div class="flex items-center gap-2 pt-1 text-outline">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span>
+<span class="font-label-sm text-label-sm">9 upvotes</span>
+</div>
+</div>
+<!-- Background Mock Card 2 (Target of duplicate check) -->
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary">Slide 12 · Foundations</span>
+<span class="font-label-sm text-label-sm text-outline">8m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Why does recursion need a base case?</p>
+<div class="flex items-center gap-2 pt-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">thumb_up</span>
+<span class="font-label-sm text-label-sm font-semibold">14 upvotes</span>
+</div>
+</div>
+</div>
+<!-- Modal Scrim Overlay -->
+<div class="absolute inset-0 bg-surface/80 backdrop-blur-md pointer-events-none z-10 transition-opacity"></div>
+<!-- Bottom Sheet Container (Modal Presentation) -->
+<section class="relative z-20 w-full mt-4 bg-surface-container rounded-t-[28px] shadow-[0_-12px_36px_rgba(0,0,0,0.65)] flex flex-col pt-3 pb-safe transition-all duration-300">
+<!-- Tactile Drag Handle -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-2">
+<div class="w-10 h-1 rounded-full bg-surface-variant"></div>
+</div>
+<!-- Header & Dismiss -->
+<div class="px-space-md pt-2 pb-1 flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">psychology_alt</span>
+<h2 class="font-headline-md text-headline-md text-on-surface truncate">Ask Dr. Ruiz anonymously</h2>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant leading-relaxed">
+          Nobody sees your name or seat. Your question will appear to the class immediately.
+        </p>
+</div>
+<button aria-label="Dismiss question form" class="w-9 h-9 rounded-full bg-surface-variant/40 flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-variant transition-all shrink-0 active:scale-95" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Active Text Input Area (Mid-Typing Simulation) -->
+<div class="px-space-md pt-3">
+<div class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-inner flex flex-col justify-between min-h-[128px] ring-1 ring-primary/40 focus-within:ring-2 focus-within:ring-primary transition-all">
+<div class="font-body-md text-body-md text-on-surface break-words leading-relaxed">
+<span>why do we need a base case if the function just</span><span aria-hidden="true" class="inline-block w-[2px] h-[19px] ml-0.5 translate-y-[3px] bg-primary animate-pulse"></span>
+</div>
+<div class="flex items-center justify-between pt-3 mt-auto">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">mic</span>
+<span class="font-label-sm text-label-sm">Lecture audio synced (00:34:12)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">47/280</span>
+</div>
+</div>
+</div>
+<!-- AI Duplicate / Relevance Detection Card -->
+<div class="px-space-md pt-space-md">
+<div class="bg-surface-variant/50 rounded-xl p-space-md flex flex-col gap-space-sm relative overflow-hidden shadow-sm">
+<!-- Soft Tint Radiance Backdrop -->
+<div aria-hidden="true" class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-tertiary/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-1.5 text-tertiary">
+<span class="font-headline-sm text-headline-sm leading-none">✦</span>
+<span class="font-label-sm text-label-sm tracking-wide uppercase font-semibold">Looks similar to an existing question</span>
+</div>
+<div class="bg-surface-container-lowest/60 rounded-lg p-3 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<div class="flex flex-col min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium leading-snug line-clamp-2">
+              “Why does recursion need a base case?”
+            </p>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold text-secondary">▲ 14 votes</span>
+<span class="text-[10px] text-outline">•</span>
+<span class="font-label-sm text-label-sm">Asked by Student in Row C</span>
+</div>
+</div>
+</div>
+<!-- Inline Conflict Actions -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary font-label-lg text-label-lg py-2.5 px-4 rounded-full flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">thumb_up</span>
+<span>Upvote that instead</span>
+</button>
+<button class="px-4 py-2 text-center text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors active:scale-95" type="button">
+            Post mine anyway
+          </button>
+</div>
+</div>
+</div>
+<!-- Quiet Context Helper -->
+<div class="px-space-md pt-space-sm flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">visibility_off</span>
+<span class="font-label-sm text-label-sm">Screen dim mode protected</span>
+</div>
+<span class="font-label-sm text-label-sm">Fast-path to podium</span>
+</div>
+<!-- Modal Footer Actions Bar -->
+<div class="px-space-md pt-4 mt-2 flex items-center justify-between gap-space-sm bg-surface-container">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-variant/60 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-sm text-label-sm">Posted anonymously</span>
+</div>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-full flex items-center gap-1.5 shadow-md hover:bg-primary-fixed-dim active:scale-95 transition-all" type="button">
+<span>Send Question</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+</div></main></body></html>

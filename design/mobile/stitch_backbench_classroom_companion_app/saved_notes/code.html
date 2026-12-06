@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#e5deff", "surface-container-low": "#191c21", "primary-container": "#4fb39a", "secondary-container": "#c58311", "on-secondary": "#452b00", "on-primary-fixed-variant": "#005142", "inverse-primary": "#006b58", "secondary-fixed": "#ffddb5", "primary-fixed": "#92f5d9", "on-secondary-fixed": "#2a1800", "error-container": "#93000a", "on-tertiary-fixed-variant": "#4633a2", "tertiary": "#c8bfff", "on-primary-container": "#004135", "tertiary-container": "#a394ff", "secondary": "#ffb956", "on-error": "#690005", "tertiary-fixed-dim": "#c8bfff", "on-surface": "#e1e2e9", "surface-dim": "#101418", "inverse-on-surface": "#2e3036", "on-secondary-fixed-variant": "#633f00", "secondary-fixed-dim": "#ffb956", "surface-bright": "#36393f", "on-primary-fixed": "#002019", "surface": "#101418", "on-tertiary-fixed": "#1a0064", "outline-variant": "#3e4945", "on-primary": "#00382d", "error": "#ffb4ab", "surface-variant": "#32353a", "surface-container": "#1d2025", "primary-fixed-dim": "#76d8be", "on-tertiary": "#2e148c", "outline": "#87938e", "on-background": "#e1e2e9", "primary": "#76d8be", "on-secondary-container": "#3d2500", "background": "#101418", "on-surface-variant": "#bdc9c4", "on-error-container": "#ffdad6", "on-tertiary-container": "#372194", "surface-container-lowest": "#0b0e13", "surface-container-highest": "#32353a", "inverse-surface": "#e1e2e9", "surface-tint": "#76d8be", "surface-container-high": "#272a2f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "space-xl": "1.75rem", "space-lg": "1.25rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": ["Newsreader"], "body-lg": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Newsreader"], "body-md": ["Inter"], "headline-lg": ["Newsreader"], "headline-md": ["Newsreader"] }, "fontSize": { "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "500" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-sm": ["19px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #101418; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.35)]"><div class="h-24 px-margin flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-h-[44px]"><img alt="Backbench Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDh-vcliRSj4EouYPqVlXo6DMf7_EZ9AQte3jNK8Lj0zx05EqyumYZGpyr12etklYNoGdYI5QJ-HklpRAEAad0DTAIXA0T3iXlHLnss1DNsu0xVpA8K4rAWURncHHXRtmfs-tjjcTrC7ndiTF7ZgwYv7CHsV8ycNoOJomBMuBHB__Lqlc_Tdkql2He-2NeVaHD7_KdyMg3WAnN-I14fKtBo_BcrMyjD6hvQx6UUUnM99A"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-medium">Backbench</span></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-variant/40 text-on-surface text-label-md font-label-md"><span class="material-symbols-outlined text-[15px] text-on-surface-variant">lock</span><span>Anonymous</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center"><div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-surface-container-high/80 text-on-surface-variant text-label-sm font-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span>Connected to Dr. Ruiz's laptop</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full max-w-[480px] mx-auto px-margin pt-24 pb-24 bg-surface"><div class="flex flex-col w-full pb-12 gap-space-lg select-none">
+<!-- Privacy & Lecture Session Context Card -->
+<section class="bg-surface-container-low rounded-[20px] p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">CS 204 · Lecture 14</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-medium truncate">Saved Notes</h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1.5 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span>Private to you (<span class="text-on-surface font-medium">Blue Fox</span>)</span>
+</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[20px] text-tertiary">bookmark_manager</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-space-sm bg-surface-container/60 rounded-xl p-space-sm">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0">offline_pin</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-tight">
+        Stored locally on this phone. Completely invisible to Dr. Ruiz and classmates.
+      </p>
+</div>
+</section>
+<!-- Filter & Segment Pills -->
+<section class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+<button class="filter-chip active flex items-center gap-1.5 px-4 h-9 rounded-full bg-primary text-on-primary font-label-md text-label-md shrink-0 transition-transform active:scale-95 shadow-sm" data-category="all">
+<span>All</span>
+<span class="px-1.5 py-0.2 rounded-full bg-on-primary/20 text-on-primary text-[11px] font-bold">6</span>
+</button>
+<button class="filter-chip flex items-center gap-1.5 px-4 h-9 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors active:scale-95" data-category="lost">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Lost Moments</span>
+<span class="text-[11px] opacity-70">2</span>
+</button>
+<button class="filter-chip flex items-center gap-1.5 px-4 h-9 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors active:scale-95" data-category="slides">
+<span>Slide Snaps</span>
+<span class="text-[11px] opacity-70">3</span>
+</button>
+<button class="filter-chip flex items-center gap-1.5 px-4 h-9 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors active:scale-95" data-category="qa">
+<span>Answered Qs</span>
+<span class="text-[11px] opacity-70">1</span>
+</button>
+</section>
+<!-- Timeline Stream -->
+<section class="flex flex-col gap-space-md" id="notes-stream">
+<!-- Item 1: Lost Moment Anchor (Amber / Tactile) -->
+<article class="note-card bg-surface-container-low rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden transition-all duration-200" data-cat="lost">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/40 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">history_edu</span>
+<span>Signal: Lost · Auto-saved</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">00:24:12</span>
+</div>
+<button aria-label="Bookmark options" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface active:bg-surface-variant">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-medium leading-snug">Slide 18 · Stack Frames &amp; Activation Records</h2>
+<div class="bg-surface-container/70 rounded-xl p-3 mt-1 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider">Private Note</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Review activation record stack popping order before lab tomorrow. Watch how return pointer moves.</p>
+</div>
+</div>
+<!-- Slide Snapshot Visual Placeholder -->
+<div class="relative w-full h-32 rounded-xl overflow-hidden bg-surface-container-highest mt-1 group">
+<img class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-300" data-alt="Dark chalkboard style academic lecture slide showing stack frame diagrams, activation record memory layout, return addresses, and recursive pointer trace. Discreet warm paper lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlOS3YTaR2ZfTY6m4rq5u-c3sRGsgF5aKinL90kqWwrN7IzW3CWmpujfU4E95IaKxvurttw4SqkeW3T5qzlG4n2B3q6vbFi9JTYndlak2AVuj7QO0L1MUtkVJ4c36kFFOsUmmzVIXHefZ0yYViw0Qg4j8qhbggBdZf0oDb19RlPQWYrE4dveMedPwVXGskc_pDAf8B7FagFEswz-5-_UJGXHKZceXu7dHTuGCYcbHy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex items-end justify-between p-2.5">
+<span class="font-label-sm text-label-sm text-on-surface bg-surface/80 px-2 py-0.5 rounded backdrop-blur-sm">Slide 18 snapshot</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface">zoom_in</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<button class="inline-flex items-center gap-1.5 text-secondary font-label-md text-label-md px-3 py-1.5 rounded-full hover:bg-secondary/10 transition-colors">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+<span>Review 2-min breakdown</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24m into lecture</span>
+</div>
+</article>
+<!-- Item 2: AI Memory Anchor (Violet Accents) -->
+<article class="note-card bg-surface-container-low rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden transition-all duration-200" data-cat="slides">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span>✦ AI Memory Anchor</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">00:31:05</span>
+</div>
+<button aria-label="Bookmark options" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface active:bg-surface-variant">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-medium leading-snug">Slide 22 · Base Case Return Values</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+          “Without an explicit base case, call stack exceeds memory allocation triggering <span class="font-mono text-tertiary text-[14px]">StackOverflowError</span>.”
+        </p>
+</div>
+<!-- Slide Snapshot Visual Placeholder -->
+<div class="relative w-full h-28 rounded-xl overflow-hidden bg-surface-container-highest mt-1 group">
+<img class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist syntax snippet of a base case in Java showing if n less than or equal to 1 return 1, highlighted in clean monospace font against dark chalkboard background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9_OmuwjoXNYxOwtSLfmtP0xWL6uYEQZ5CkoTsqpPDjJg5kayzMhCjgj7BjcqRWJEQMrQIxXrb8xnuHEGbflancw-0bHSgbVMXA_OsuD0ByK5VDUhhX6_GgGVOG7UekRqG5xP2EsCSnmV4Q9JST4STfcOOOCZG7--fOgA67oo8ycijBpqrwv2RtDry15Wzn2v1m7BpBMu8TlGhZay2cCFxYlZFVbFeyzB5BGES4Ggm"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/70 via-transparent to-transparent flex items-end p-2.5">
+<span class="font-label-sm text-label-sm text-on-surface bg-surface/80 px-2 py-0.5 rounded backdrop-blur-sm">Code example captured</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-tertiary">#KeyConcept</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant">#ExamPrep</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant">#Recursion</span>
+</div>
+</article>
+<!-- Item 3: Bookmarked Live Question & Instructor Response (Chalk Green) -->
+<article class="note-card bg-surface-container-low rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden transition-all duration-200" data-cat="qa">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Answered by Dr. Ruiz</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Slide 18</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span>
+<span class="font-label-sm text-label-sm">14</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-medium leading-snug">
+          “Does each recursive call duplicate the entire array in memory?”
+        </h2>
+<div class="bg-surface-container/60 rounded-xl p-3 mt-1.5 flex flex-col gap-1">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[15px]">record_voice_over</span>
+<span class="font-label-sm text-label-sm font-semibold">Verified Answer</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            Passed by reference/pointer in C++ &amp; Java, not duplicated. Only the pointer variable is stored on the activation frame. Big relief for space complexity.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bookmarked from Live Feed</span>
+<button class="inline-flex items-center gap-1 text-primary font-label-md text-label-md px-2 py-1 rounded-lg hover:bg-primary/10">
+<span>View thread</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Item 4: Saved Quiz Insight (Tactile Study Anchor) -->
+<article class="note-card bg-surface-container-low rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden transition-all duration-200" data-cat="lost">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-error">quiz</span>
+<span>Ungraded Check-in · Q2</span>
+</span>
+<span class="font-label-sm text-label-sm text-error">Missed live</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">00:18:40</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-medium leading-snug">
+          Why tail-call recursion allows O(1) stack frame optimization
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Bookmark note attached: <span class="text-on-surface">"Compiler turns it into an iterative loop if the return expression is purely the recursive call without pending addition."</span>
+</p>
+</div>
+<!-- Quick Concept Mini-Diagram (Progressive memory footprint) -->
+<div class="bg-surface-container/70 rounded-xl p-3 flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Standard recursion</span>
+<span class="font-label-md text-label-md text-error">O(N) stack frames</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">east</span>
+<div class="flex flex-col gap-0.5 text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tail call recursion</span>
+<span class="font-label-md text-label-md text-primary">O(1) reusable frame</span>
+</div>
+</div>
+</article>
+</section>
+<!-- Export & Sync Strip -->
+<section class="bg-surface-container-low rounded-[20px] p-space-md flex flex-col gap-space-sm shadow-sm mt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">sync_saved_locally</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium">Study Sheet Sync</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-medium">Auto-ready</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+      Export your timestamped bookmarks and private notes directly to personal Markdown, Notion, or Obsidian once lecture concludes.
+    </p>
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<button class="h-12 px-4 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high active:scale-98 transition-all">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Markdown (.md)</span>
+</button>
+<button class="h-12 px-4 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high active:scale-98 transition-all">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span>Copy Summary</span>
+</button>
+</div>
+</section>
+<!-- Sticky Thumb Zone Quick Action Bar -->
+<div class="sticky bottom-4 z-20 flex items-center justify-between gap-space-sm bg-surface-container-high/90 backdrop-blur-md p-2 rounded-full shadow-lg border border-transparent">
+<button class="flex-1 h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-95 transition-transform" id="add-note-btn">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Add Note on Slide 24</span>
+</button>
+<button aria-label="Bookmark current instant" class="w-12 h-12 rounded-full bg-surface-container text-secondary flex items-center justify-center shrink-0 active:scale-90 transition-transform" id="bookmark-instant-btn">
+<span class="material-symbols-outlined text-[22px]">bookmark_add</span>
+</button>
+</div>
+<!-- Interactive Slide Note Modal Sheet (Mocked inline) -->
+<div class="fixed inset-x-0 bottom-0 z-50 transform translate-y-full transition-transform duration-300 max-w-[480px] mx-auto px-margin pb-6 pointer-events-none" id="quick-note-modal">
+<div class="bg-surface-container-high rounded-[28px] p-space-lg shadow-2xl flex flex-col gap-space-md pointer-events-auto">
+<div class="w-10 h-1 bg-on-surface-variant/30 rounded-full mx-auto"></div>
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Slide 24 · 00:36:14</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-medium">Quick Personal Reflection</h3>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant" id="close-modal-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="bg-surface-container rounded-xl p-3">
+<textarea class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant focus:outline-none resize-none font-body-md text-body-md" id="modal-textarea" placeholder="Jot down a question, realization, or lab reminder..." rows="3"></textarea>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">visibility_off</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Device only · Encrypted</span>
+</div>
+<button class="px-5 h-11 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold" id="save-note-btn">
+          Save Note
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.note-card');
+    const addBtn = document.getElementById('add-note-btn');
+    const instantBtn = document.getElementById('bookmark-instant-btn');
+    const modal = document.getElementById('quick-note-modal');
+    const closeBtn = document.getElementById('close-modal-btn');
+    const saveBtn = document.getElementById('save-note-btn');
+    const textarea = document.getElementById('modal-textarea');
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        chip.classList.add('bg-primary', 'text-on-primary');
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+        const cat = chip.getAttribute('data-category');
+        cards.forEach(card => {
+          if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    const openModal = () => {
+      modal.classList.remove('translate-y-full');
+      textarea.focus();
+    };
+
+    const closeModal = () => {
+      modal.classList.add('translate-y-full');
+      textarea.value = '';
+    };
+
+    addBtn?.addEventListener('click', openModal);
+    closeBtn?.addEventListener('click', closeModal);
+
+    instantBtn?.addEventListener('click', () => {
+      instantBtn.classList.add('bg-secondary', 'text-on-secondary');
+      setTimeout(() => {
+        instantBtn.classList.remove('bg-secondary', 'text-on-secondary');
+      }, 700);
+    });
+
+    saveBtn?.addEventListener('click', () => {
+      if (textarea.value.trim() !== '') {
+        closeModal();
+      }
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.4)]" data-active-classes="text-primary font-semibold"><div class="max-w-[480px] mx-auto flex items-center justify-around h-20 px-space-sm"><a class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="class" href="#"><span class="material-symbols-outlined text-[24px]">co_present</span><span class="font-label-sm text-label-sm">Class</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="questions" href="#"><span class="material-symbols-outlined text-[24px]">forum</span><span class="font-label-sm text-label-sm">Questions</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="recap" href="#"><span class="material-symbols-outlined text-[24px]">auto_awesome</span><span class="font-label-sm text-label-sm">Recap</span></a></div></nav></body></html>

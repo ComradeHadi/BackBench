@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"outline-variant":"#bec9c4","background":"#f9f9ff","surface-container-low":"#f2f3fd","on-background":"#191c22","outline":"#6f7975","on-primary-fixed-variant":"#005141","surface-container-lowest":"#ffffff","surface-container-highest":"#e0e2ec","surface-container":"#ecedf7","on-surface-variant":"#3f4945","secondary":"#585e6d","on-secondary-container":"#5d6272","surface-container-high":"#e6e8f1","on-secondary-fixed":"#151c28","on-primary-fixed":"#002019","on-error":"#ffffff","on-primary":"#ffffff","surface-dim":"#d8d9e3","on-secondary-fixed-variant":"#414755","on-tertiary":"#ffffff","primary-container":"#1f6f5c","primary-fixed-dim":"#8ad5be","tertiary-fixed":"#e5deff","secondary-fixed-dim":"#c1c6d8","on-error-container":"#93000a","inverse-on-surface":"#eff0fa","tertiary-fixed-dim":"#c8bfff","error":"#ba1a1a","on-tertiary-fixed":"#190064","surface-bright":"#f9f9ff","secondary-fixed":"#dde2f4","primary":"#005645","tertiary-container":"#624ecc","error-container":"#ffdad6","inverse-primary":"#8ad5be","surface-variant":"#e0e2ec","inverse-surface":"#2d3038","on-tertiary-container":"#e2dbff","secondary-container":"#dadff1","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#452dae","on-surface":"#191c22","surface":"#f9f9ff","tertiary":"#4933b3","on-primary-container":"#a3efd7","surface-tint":"#186a57","primary-fixed":"#a5f2d9"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","space-sm":"0.5rem","margin":"1.5rem","margin-wide":"2rem","gutter-compact":"0.75rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-lg":"1.5rem"},"fontFamily":{"stat-metric":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"headline-md":["Newsreader"],"headline-lg":["Newsreader"],"display-lg":["Newsreader"],"headline-sm":["Newsreader"],"body-sm":["Inter"],"label-md":["Inter"]},"fontSize":{"stat-metric":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"2rem","fontWeight":"500"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.015em","fontWeight":"400"}],"display-lg":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.02em","fontWeight":"400"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"500"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","fontWeight":"400"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.03em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><aside class="fixed left-0 top-0 h-screen w-20 bg-surface-container-low z-50 flex flex-col items-center justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col items-center gap-space-lg w-full"><div class="flex items-center justify-center p-space-xs"><img alt="Backbench Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDq9tp73HvVIOQogC--z1Nx0ExY7iZvE8Hh43OPUNTOjLa7z1Ig5XrCIDlRCAwEClr2OwAfbm0sNLyhG9gVqhULJdem-BIeqDXmaDxbr0IY0r35RjadHsNrhy54q_D-R58TI9i8ytkmU5vH8o_wXB0dTmhoOqXkavdO4RYWn6LVxs3UttAlShviySRcTEYQ_AyzqOLVm77Uvx3vkyuOSlEGTz-d-1M5qxL6yK04JQu8jA"/></div><nav class="flex flex-col items-center gap-space-sm w-full px-space-xs" data-active-classes="bg-primary-container text-on-primary font-bold shadow-sm"><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="live-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">sensors</span><span class="font-label-md text-label-md tracking-tight">Live</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="ai-quiz-builder" href="#"><span class="material-symbols-outlined text-[22px]">quiz</span><span class="font-label-md text-label-md tracking-tight">Quizzes</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-14 rounded-xl transition-all gap-1 group bg-primary-container text-on-primary font-bold shadow-sm" data-path="session-summary" href="#"><span class="material-symbols-outlined text-[22px]">folder</span><span class="font-label-md text-label-md tracking-tight">Sessions</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="session-settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span><span class="font-label-md text-label-md tracking-tight">Settings</span></a></nav></div><div class="flex flex-col items-center gap-space-xs"><div class="relative group cursor-pointer flex flex-col items-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container-highest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFEzJGD5Emovx9MlbqEgBQFW7W1DvyrxxxFUQ7LUhjEtp1g0bFgmJo2yn-2Lus60oQKRgHOxnUAec-1wCIu7XZnFvbfWYs-kzvlP528m_q-p8_4THp7ig3-IfFD-fdofmZQzzAvaltaEUZMrl_YBCNATI-oR9zGgFWqzsCVOWPy6i-FOieWeoZN-X13m8rh8UCxCwY7ls70I5LPPWuF9YvxKunxCa07k96-dyUchAu"/><div class="absolute left-full ml-space-sm px-space-sm py-1 bg-inverse-surface text-inverse-on-surface font-label-md text-label-md rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-md z-50">Dr. Elena Ruiz</div></div></div></aside><div class="pl-20"><header class="fixed top-0 left-20 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.03)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md min-w-0"><div class="flex items-center gap-2"><span class="font-label-lg text-label-lg font-bold text-on-surface tracking-tight truncate">CS 204 · Data Structures</span><span class="text-outline-variant font-label-md">/</span><span class="font-body-md text-body-md text-on-surface-variant italic truncate">Recursion &amp; the Call Stack</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface bg-surface-container-low px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-primary text-[18px]">timer</span><span class="tabular-nums font-semibold">42:15</span></div><div class="flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface-variant bg-surface-container-low px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[18px]">group</span><span class="tabular-nums font-semibold">38 connected</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-[#E8F2EF] text-[#1F6F5C] font-label-md text-label-md"><span class="w-1.5 h-1.5 rounded-full bg-[#1F6F5C]"></span><span>Hosting offline</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-[#F0EEFC] text-[#6E5BD9] font-label-md text-label-md"><span>✦ AI: Local model</span></div><a class="inline-flex items-center gap-1 px-space-md py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-colors" data-path="projector-display" href="#"><span class="material-symbols-outlined text-[16px]">present_to_all</span><span>Projector View ↗</span></a></div></header><main class="relative pt-16 w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-margin-wide py-space-xl flex flex-col gap-space-xl">
+<!-- Top Greeting Section with Scholarly Composure -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="inline-flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container-low text-primary-container font-label-md text-label-md w-fit shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span>Local Wi-Fi Active · Direct peer hotspot ready (No external internet required)</span>
+</div>
+<h1 class="font-headline-lg text-display-lg text-on-surface tracking-tight mt-space-xs">
+          Good morning, Dr. Ruiz
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Set up today's live lecture session or resume from recent class archives.
+        </p>
+</div>
+<!-- Quick Session Hardware Telemetry -->
+<div class="flex items-center gap-space-md p-space-sm rounded-xl bg-surface-container-low text-on-surface-variant font-label-md text-label-md shadow-sm">
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-lg bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">wifi_tethering</span>
+<span class="font-semibold text-on-surface">SSID: Ruiz-CS204-Class</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-lg bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">memory</span>
+<span class="font-semibold text-on-surface">Llama 3 8B · Metal Core Loaded</span>
+</div>
+</div>
+</div>
+<!-- Main Live Deck Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Primary Launch Card (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-xl relative overflow-hidden">
+<!-- Delicate ink flourish in top corner -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">podium</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Start a Live Session</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure real-time student interaction channel for today's lecture</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-md bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase tracking-wider">
+<span>Terminal 01</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Course Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between">
+<span>Course Offering</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-normal">Active Term: Fall 2024</span>
+</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container rounded-lg px-space-md py-3 pr-10 font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all cursor-pointer">
+<option selected="">CS 204 · Data Structures (Section 02)</option>
+<option>CS 204 · Data Structures (Section 01)</option>
+<option>CS 501 · Advanced Algorithmics</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Room Code Generator -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface">Local Peer Code</label>
+<button class="font-label-md text-label-md text-primary-container hover:text-primary transition-colors flex items-center gap-1" id="randomize-btn" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>Randomize</span>
+</button>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg px-space-md py-2.5">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-outline text-[18px]">qr_code_2</span>
+<span class="font-mono font-bold text-headline-sm tracking-widest text-primary-container" id="room-code">K7M-2QX</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-lowest px-2 py-0.5 rounded shadow-sm">Hotspot Bound</span>
+</div>
+</div>
+<!-- Session Topic Title -->
+<div class="md:col-span-2 flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface">Session Topic / Subtitle</label>
+<input class="w-full bg-surface-container-low hover:bg-surface-container focus:bg-surface-container-lowest rounded-lg px-space-md py-3 font-body-md text-body-md text-on-surface focus:outline-none transition-all" placeholder="e.g. Asymptotic Complexity &amp; Master Theorem" type="text" value="Recursion &amp; the Call Stack"/>
+</div>
+</div>
+<!-- Material Drop Zone -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span>Class Artifacts</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-normal">(Notes, PDF, or Slides)</span>
+</label>
+<span class="font-label-md text-label-md text-tertiary flex items-center gap-1">
+<span>✦ Local Llama RAG indexed</span>
+</span>
+</div>
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">lecture_08_recursion.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2.4 MB · 36 slides ingested · Ready for contextual quiz generation</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="font-label-md text-label-md text-primary-container bg-surface-container-lowest px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">check_circle</span>
+<span>Indexed</span>
+</span>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container flex items-center justify-center text-outline transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Drag secondary handout or replace deck anytime during lecture</span>
+</div>
+</div>
+</div>
+<!-- Behavioral Toggles -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface">Interaction Protocol</label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Toggle 1 -->
+<label class="flex flex-col p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">visibility_off</span>
+<input checked="" class="w-4 h-4 accent-[#1F6F5C] rounded cursor-pointer" type="checkbox"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Anonymous Q&amp;A</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Encourages questions from hesitant students</span>
+</label>
+<!-- Toggle 2 -->
+<label class="flex flex-col p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">speed</span>
+<input checked="" class="w-4 h-4 accent-[#1F6F5C] rounded cursor-pointer" type="checkbox"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">"I'm Lost" Meter</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Glanceable real-time cohort comprehension pulse</span>
+</label>
+<!-- Toggle 3 -->
+<label class="flex flex-col p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">auto_awesome</span>
+<input checked="" class="w-4 h-4 accent-[#624ECC] rounded cursor-pointer" type="checkbox"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">AI Question Clustering</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Groups duplicate inquiries via local Llama 3</span>
+</label>
+</div>
+</div>
+<!-- Launch Execution CTA -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">security</span>
+<span>Zero telemetry sent off-machine · Air-gapped compliance</span>
+</div>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-space-xl py-3.5 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg shadow-sm transition-all text-center" data-path="live-dashboard" href="#">
+<span>Start Live Session</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right Auxiliary Column: Hardware & Cohort Readiness (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Live Hotspot Status Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Hotspot Readiness</span>
+<span class="px-2 py-0.5 rounded-full bg-[#EBF7F0] text-[#2E8B57] font-label-md text-label-md font-semibold">Active</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hotspot Signal</span>
+<span class="font-label-lg text-label-lg text-on-surface">5.0 GHz (Hall B4)</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Auditorium Range</span>
+<span class="font-label-lg text-label-lg text-on-surface">Full coverage (~65m)</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Subnet Capacity</span>
+<span class="font-label-lg text-label-lg text-on-surface">Max 120 nodes</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">qr_code_scanner</span>
+<span>Projector will display a giant QR code immediately once session starts.</span>
+</div>
+</div>
+<!-- Quick Template Preset Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Lesson Archetypes</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">3 Presets</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<button class="text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-1 group" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Standard Lecture + Checkpoints</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Q&amp;A queue + 2 automated quiz pauses</span>
+</button>
+<button class="text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-1 group" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Socratic Discussion Mode</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Anonymous open inquiries, upvoting prioritized</span>
+</button>
+<button class="text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-1 group" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Code Walkthrough &amp; Debug</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Continuous "Lost" meter with code snippet paste</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Sessions & Archives Section -->
+<div class="flex flex-col gap-space-lg pt-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Pedagogical Memory</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Recent Sessions &amp; Archives</h2>
+</div>
+<div class="flex items-center gap-space-sm">
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary-container hover:text-primary transition-colors" data-path="session-summary" href="#">
+<span>View all past semesters</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 3-Column Archives Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Card A: Nov 12 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-lg group">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Nov 12 · 10:00 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md">CS 204</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Tree Traversals &amp; BSTs
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Pre-order, in-order, post-order recursive invariants.</p>
+</div>
+<!-- Attendance & Questions Telemetry -->
+<div class="flex items-center gap-space-lg pt-space-xs">
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">group</span>
+<span>41 students</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">chat_bubble</span>
+<span>19 questions</span>
+</div>
+</div>
+<!-- Sparkline Visual: Mild peak mid-class -->
+<div class="flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span>Confusion Sparkline</span>
+<span class="text-[#F2A93B] font-semibold">Mild peak @ 28m</span>
+</div>
+<div class="h-10 w-full pt-1">
+<svg class="w-full h-full text-secondary overflow-visible" preserveaspectratio="none" viewbox="0 0 100 24">
+<path d="M 0,20 Q 20,18 35,16 T 50,6 T 65,14 T 85,19 L 100,20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+<circle class="fill-[#F2A93B]" cx="50" cy="6" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center justify-between pt-space-sm font-label-lg text-label-lg text-primary-container group-hover:text-primary transition-colors" data-path="session-summary" href="#">
+<span>Review Summary</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Card B: Nov 10 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-lg group">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Nov 10 · 10:00 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md">CS 204</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Stacks, Queues &amp; Deques
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">LIFO/FIFO guarantees &amp; circular array ring buffers.</p>
+</div>
+<!-- Attendance & Questions Telemetry -->
+<div class="flex items-center gap-space-lg pt-space-xs">
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">group</span>
+<span>38 students</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">chat_bubble</span>
+<span>14 questions</span>
+</div>
+</div>
+<!-- Sparkline Visual: Low, calm green -->
+<div class="flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span>Confusion Sparkline</span>
+<span class="text-[#2E8B57] font-semibold">Calm &amp; Stable</span>
+</div>
+<div class="h-10 w-full pt-1">
+<svg class="w-full h-full text-secondary overflow-visible" preserveaspectratio="none" viewbox="0 0 100 24">
+<path d="M 0,19 Q 25,18 45,19 T 70,17 T 88,18 L 100,19" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+<circle class="fill-[#2E8B57]" cx="70" cy="17" r="2.5"></circle>
+</svg>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center justify-between pt-space-sm font-label-lg text-label-lg text-primary-container group-hover:text-primary transition-colors" data-path="session-summary" href="#">
+<span>Review Summary</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Card C: Nov 05 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-lg group">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Nov 05 · 10:00 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md">CS 204</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Asymptotic Analysis &amp; Big-O
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Formal definition of Ω, Θ, O; recurrence relations.</p>
+</div>
+<!-- Attendance & Questions Telemetry -->
+<div class="flex items-center gap-space-lg pt-space-xs">
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">group</span>
+<span>44 students</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">chat_bubble</span>
+<span>32 questions</span>
+</div>
+</div>
+<!-- Sparkline Visual: Higher peak at 35m -->
+<div class="flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span>Confusion Sparkline</span>
+<span class="text-[#E5604D] font-semibold">Friction peak @ 35m</span>
+</div>
+<div class="h-10 w-full pt-1">
+<svg class="w-full h-full text-secondary overflow-visible" preserveaspectratio="none" viewbox="0 0 100 24">
+<path d="M 0,20 Q 30,19 45,17 T 65,4 T 80,14 L 100,18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+<circle class="fill-[#E5604D]" cx="65" cy="4" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center justify-between pt-space-sm font-label-lg text-label-lg text-primary-container group-hover:text-primary transition-colors" data-path="session-summary" href="#">
+<span>Review Summary</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Subtle interactivity for the Room Code generator
+    const randomizeBtn = document.getElementById('randomize-btn');
+    const roomCodeEl = document.getElementById('room-code');
+    const sampleCodes = ['K7M-2QX', 'P4N-9TR', 'R8B-3KL', 'C5W-7HY', 'M2D-8VX'];
+    let codeIndex = 0;
+
+    if (randomizeBtn && roomCodeEl) {
+      randomizeBtn.addEventListener('click', () => {
+        codeIndex = (codeIndex + 1) % sampleCodes.length;
+        roomCodeEl.textContent = sampleCodes[codeIndex];
+      });
+    }
+  </script>
+</div></main></div></body></html>

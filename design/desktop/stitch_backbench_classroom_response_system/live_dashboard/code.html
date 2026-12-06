@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"outline-variant":"#bec9c4","background":"#f9f9ff","surface-container-low":"#f2f3fd","on-background":"#191c22","outline":"#6f7975","on-primary-fixed-variant":"#005141","surface-container-lowest":"#ffffff","surface-container-highest":"#e0e2ec","surface-container":"#ecedf7","on-surface-variant":"#3f4945","secondary":"#585e6d","on-secondary-container":"#5d6272","surface-container-high":"#e6e8f1","on-secondary-fixed":"#151c28","on-primary-fixed":"#002019","on-error":"#ffffff","on-primary":"#ffffff","surface-dim":"#d8d9e3","on-secondary-fixed-variant":"#414755","on-tertiary":"#ffffff","primary-container":"#1f6f5c","primary-fixed-dim":"#8ad5be","tertiary-fixed":"#e5deff","secondary-fixed-dim":"#c1c6d8","on-error-container":"#93000a","inverse-on-surface":"#eff0fa","tertiary-fixed-dim":"#c8bfff","error":"#ba1a1a","on-tertiary-fixed":"#190064","surface-bright":"#f9f9ff","secondary-fixed":"#dde2f4","primary":"#005645","tertiary-container":"#624ecc","error-container":"#ffdad6","inverse-primary":"#8ad5be","surface-variant":"#e0e2ec","inverse-surface":"#2d3038","on-tertiary-container":"#e2dbff","secondary-container":"#dadff1","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#452dae","on-surface":"#191c22","surface":"#f9f9ff","tertiary":"#4933b3","on-primary-container":"#a3efd7","surface-tint":"#186a57","primary-fixed":"#a5f2d9"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","space-sm":"0.5rem","margin":"1.5rem","margin-wide":"2rem","gutter-compact":"0.75rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-lg":"1.5rem"},"fontFamily":{"stat-metric":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"headline-md":["Newsreader"],"headline-lg":["Newsreader"],"display-lg":["Newsreader"],"headline-sm":["Newsreader"],"body-sm":["Inter"],"label-md":["Inter"]},"fontSize":{"stat-metric":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"2rem","fontWeight":"500"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.015em","fontWeight":"400"}],"display-lg":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.02em","fontWeight":"400"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"500"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","fontWeight":"400"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.03em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><aside class="fixed left-0 top-0 h-screen w-20 bg-surface-container-low z-50 flex flex-col items-center justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col items-center gap-space-lg w-full"><div class="flex items-center justify-center p-space-xs"><img alt="Backbench Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDq9tp73HvVIOQogC--z1Nx0ExY7iZvE8Hh43OPUNTOjLa7z1Ig5XrCIDlRCAwEClr2OwAfbm0sNLyhG9gVqhULJdem-BIeqDXmaDxbr0IY0r35RjadHsNrhy54q_D-R58TI9i8ytkmU5vH8o_wXB0dTmhoOqXkavdO4RYWn6LVxs3UttAlShviySRcTEYQ_AyzqOLVm77Uvx3vkyuOSlEGTz-d-1M5qxL6yK04JQu8jA"/></div><nav class="flex flex-col items-center gap-space-sm w-full px-space-xs" data-active-classes="bg-primary-container text-on-primary font-bold shadow-sm"><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-14 rounded-xl transition-all gap-1 group bg-primary-container text-on-primary font-bold shadow-sm" data-path="live-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">sensors</span><span class="font-label-md text-label-md tracking-tight">Live</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="ai-quiz-builder" href="#"><span class="material-symbols-outlined text-[22px]">quiz</span><span class="font-label-md text-label-md tracking-tight">Quizzes</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="session-summary" href="#"><span class="material-symbols-outlined text-[22px]">folder</span><span class="font-label-md text-label-md tracking-tight">Sessions</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all gap-1 group" data-path="session-settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span><span class="font-label-md text-label-md tracking-tight">Settings</span></a></nav></div><div class="flex flex-col items-center gap-space-xs"><div class="relative group cursor-pointer flex flex-col items-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container-highest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFEzJGD5Emovx9MlbqEgBQFW7W1DvyrxxxFUQ7LUhjEtp1g0bFgmJo2yn-2Lus60oQKRgHOxnUAec-1wCIu7XZnFvbfWYs-kzvlP528m_q-p8_4THp7ig3-IfFD-fdofmZQzzAvaltaEUZMrl_YBCNATI-oR9zGgFWqzsCVOWPy6i-FOieWeoZN-X13m8rh8UCxCwY7ls70I5LPPWuF9YvxKunxCa07k96-dyUchAu"/><div class="absolute left-full ml-space-sm px-space-sm py-1 bg-inverse-surface text-inverse-on-surface font-label-md text-label-md rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-md z-50">Dr. Elena Ruiz</div></div></div></aside><div class="pl-20"><header class="fixed top-0 left-20 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.03)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md min-w-0"><div class="flex items-center gap-2"><span class="font-label-lg text-label-lg font-bold text-on-surface tracking-tight truncate">CS 204 · Data Structures</span><span class="text-outline-variant font-label-md">/</span><span class="font-body-md text-body-md text-on-surface-variant italic truncate">Recursion &amp; the Call Stack</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface bg-surface-container-low px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-primary text-[18px]">timer</span><span class="tabular-nums font-semibold">42:15</span></div><div class="flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface-variant bg-surface-container-low px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[18px]">group</span><span class="tabular-nums font-semibold">38 connected</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-[#E8F2EF] text-[#1F6F5C] font-label-md text-label-md"><span class="w-1.5 h-1.5 rounded-full bg-[#1F6F5C]"></span><span>Hosting offline</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-[#F0EEFC] text-[#6E5BD9] font-label-md text-label-md"><span>✦ AI: Local model</span></div><a class="inline-flex items-center gap-1 px-space-md py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-colors" data-path="projector-display" href="#"><span class="material-symbols-outlined text-[16px]">present_to_all</span><span>Projector View ↗</span></a></div></header><main class="relative pt-16 w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<div class="w-full px-space-lg py-space-md">
+<div class="grid grid-cols-12 gap-space-lg items-start">
+<!-- ================= LEFT COLUMN: LOST METER & PACE (~320px) ================= -->
+<section class="col-span-12 xl:col-span-3 lg:col-span-4 flex flex-col gap-space-md">
+<!-- Main Gauge Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold tracking-tight">Class Pulse</span>
+<div class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>Active</span>
+</div>
+</div>
+<!-- Arc Gauge & Huge Readout -->
+<div class="relative flex flex-col items-center justify-center my-space-xs">
+<svg class="w-48 h-28 overflow-visible" viewbox="0 0 160 90">
+<!-- Gauge Background Track -->
+<path class="text-surface-container" d="M 18 80 A 62 62 0 0 1 142 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="14"></path>
+<!-- Gauge Value Path: 24% of ~194.7 length = ~46.7 -->
+<path class="text-secondary" d="M 18 80 A 62 62 0 0 1 142 80" fill="none" stroke="currentColor" stroke-dasharray="194.7" stroke-dashoffset="148" stroke-linecap="round" stroke-width="14"></path>
+</svg>
+<div class="flex flex-col items-center -mt-12">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tighter tabular-nums leading-none">24%</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Confusion Index</span>
+</div>
+</div>
+<!-- Indicator Pill & Subtitle -->
+<div class="flex flex-col items-center gap-space-xs mt-space-sm pt-space-xs">
+<div class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Some Friction Detected</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">
+<strong class="text-on-surface font-semibold">9 of 38</strong> students signalled "I'm lost"
+            </p>
+</div>
+<!-- Quick Action within Pulse -->
+<button class="mt-space-md w-full py-2.5 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors flex items-center justify-center gap-2" id="pulse-btn" onclick="triggerPulseFeedback(this)">
+<span class="material-symbols-outlined text-[18px] text-primary">touch_app</span>
+<span>Request Fresh Pulse Check</span>
+</button>
+</div>
+<!-- 20-Minute Timeline Trend Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">monitoring</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold">20m Friction Trend</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors px-1.5 py-0.5 rounded bg-surface-container-low" onclick="resetPulse(this)" title="Reset Counter">
+              Reset
+            </button>
+</div>
+<!-- Minimal SVG Sparkline with Annotations -->
+<div class="w-full pt-space-xs pb-space-xs">
+<div class="relative w-full h-24 bg-surface-container-low rounded-lg p-2 flex flex-col justify-between">
+<!-- Visual Sparkline Chart -->
+<svg class="w-full h-14 overflow-visible" preserveaspectratio="none" viewbox="0 0 280 60">
+<defs>
+<lineargradient id="frictionGrad" x1="0" x2="0" y1="0" y2="1">
+<stop class="text-secondary" offset="0%" stop-color="currentColor" stop-opacity="0.25"></stop>
+<stop class="text-secondary" offset="100%" stop-color="currentColor" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Shaded Area -->
+<path d="M 0 50 Q 40 48, 80 44 T 150 46 T 210 24 T 280 28 L 280 60 L 0 60 Z" fill="url(#frictionGrad)"></path>
+<!-- Trend Line -->
+<path class="text-secondary" d="M 0 50 Q 40 48, 80 44 T 150 46 T 210 24 T 280 28" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Milestone Pins -->
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="2 2" stroke-width="1.5" x1="80" x2="80" y1="5" y2="55"></line>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="80" cy="44" r="3.5" stroke-width="2"></circle>
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="2 2" stroke-width="1.5" x1="210" x2="210" y1="5" y2="55"></line>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="210" cy="24" r="3.5" stroke-width="2"></circle>
+</svg>
+<!-- Sparkline Milestones labels -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md px-1 pt-1">
+<span class="truncate">10:14 · Base Cases</span>
+<span class="text-secondary font-semibold truncate">10:28 · Stack Rise</span>
+</div>
+</div>
+</div>
+<!-- Context Pill List -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<div class="flex items-start gap-2 p-1.5 rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+                Pace is stable. Stack memory explanation triggered 4 new inquiries.
+              </p>
+</div>
+</div>
+</div>
+<!-- Instructor Pacing Meta -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Slide Tracker</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">08 <span class="text-outline-variant font-normal">/ 24</span></span>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Topic</span>
+<p class="font-label-lg text-label-lg text-on-surface truncate max-w-[140px]">Call Stack Trace</p>
+</div>
+</div>
+</section>
+<!-- ================= CENTER COLUMN: QUESTIONS WALL (~540px) ================= -->
+<section class="col-span-12 xl:col-span-5 lg:col-span-8 flex flex-col gap-space-md">
+<!-- Header & Segmented Filter Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface font-medium">Inquiries</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold">8 Live</span>
+</div>
+<!-- Segmented Filter Control -->
+<div class="inline-flex p-1 bg-surface-container rounded-lg self-start sm:self-auto">
+<button class="px-3 py-1 text-on-surface bg-surface-container-lowest shadow-sm rounded-md font-label-md text-label-md font-semibold transition-all">
+              Top Voted
+            </button>
+<button class="px-3 py-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium transition-all">
+              Recent
+            </button>
+<button class="px-3 py-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium transition-all flex items-center gap-1">
+<span>✦ Grouped</span>
+</button>
+</div>
+</div>
+<!-- Question Cards Stream -->
+<div class="flex flex-col gap-space-md">
+<!-- FEATURED CLUSTER CARD (AI Synthesis) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden transition-all hover:shadow-md">
+<!-- Left accent stripe -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-tertiary"></div>
+<div class="flex flex-col gap-space-sm pl-1">
+<!-- AI Badge & Timestamp Bar -->
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-medium">
+<span>✦ AI Clustered · 14 students asking</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">3m ago</span>
+</div>
+<!-- Main Inquiry Header -->
+<div class="flex items-start justify-between gap-space-md mt-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-snug flex-1">
+                  Why does recursion cause stack overflow if the base case is missing?
+                </h3>
+<div class="flex flex-col items-center justify-center px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg shrink-0 tabular-nums">
+<span class="material-symbols-outlined text-[16px] leading-none">arrow_drop_up</span>
+<span class="font-bold leading-none">14</span>
+</div>
+</div>
+<!-- Clustered Sub-questions Drawer -->
+<div class="bg-surface-container-low rounded-lg p-space-sm mt-1 flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-0.5">Synthesized from 3 questions</span>
+<p class="font-body-sm text-body-sm text-on-surface flex items-start gap-1.5">
+<span class="text-tertiary font-bold">•</span>
+<span>What physically happens to memory addresses on the heap vs stack? <span class="text-on-surface-variant italic">(anon)</span></span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface flex items-start gap-1.5">
+<span class="text-tertiary font-bold">•</span>
+<span>Is maximum recursion depth hard-coded in the compiler? <span class="text-on-surface-variant italic">(anon)</span></span>
+</p>
+</div>
+<!-- Direct Action Bar -->
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md transition-colors" onclick="dismissCard(this)">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Mark Answered</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">present_to_all</span>
+<span>Project ↗</span>
+</button>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+</article>
+<!-- QUESTION CARD 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden transition-all hover:shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">5m ago · Section B</span>
+<span class="font-label-md text-label-md text-outline">Direct Question</span>
+</div>
+<div class="flex items-start justify-between gap-space-md">
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium leading-snug flex-1">
+                  How does the return address get popped from the call stack upon termination?
+                </h3>
+<div class="flex flex-col items-center justify-center px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg shrink-0 tabular-nums">
+<span class="material-symbols-outlined text-[16px] leading-none text-primary">arrow_drop_up</span>
+<span class="font-bold leading-none">8</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="dismissCard(this)">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Mark Answered</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">present_to_all</span>
+<span>Project ↗</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Anon Student</span>
+</div>
+</div>
+</article>
+<!-- QUESTION CARD 3 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden transition-all hover:shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">8m ago</span>
+<span class="font-label-md text-label-md text-outline">Conceptual</span>
+</div>
+<div class="flex items-start justify-between gap-space-md">
+<h3 class="font-body-lg text-body-lg text-on-surface font-medium leading-snug flex-1">
+                  Can every recursive algorithm strictly be rewritten as an explicit iterative loop?
+                </h3>
+<div class="flex flex-col items-center justify-center px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-lg text-label-lg shrink-0 tabular-nums">
+<span class="material-symbols-outlined text-[16px] leading-none text-primary">arrow_drop_up</span>
+<span class="font-bold leading-none">5</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="dismissCard(this)">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Mark Answered</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">present_to_all</span>
+<span>Project ↗</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Anon Student</span>
+</div>
+</div>
+</article>
+<!-- Answered Questions Toggle Bar -->
+<div class="bg-surface-container rounded-xl p-space-sm flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors" onclick="toggleAnsweredList(this)">
+<div class="flex items-center gap-2 px-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">task_alt</span>
+<span class="font-label-lg text-label-lg text-on-surface font-medium">Answered in this Lecture (6)</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform" id="answered-chevron">expand_more</span>
+</div>
+<!-- Collapsible Answered Items Container -->
+<div class="hidden flex-col gap-2" id="answered-list">
+<div class="bg-surface-container-lowest/70 p-3 rounded-lg flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm line-through truncate max-w-sm">Does Java optimize tail recursion automatically?</span>
+<span class="font-label-md text-label-md">Resolved at 10:18</span>
+</div>
+<div class="bg-surface-container-lowest/70 p-3 rounded-lg flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm line-through truncate max-w-sm">What is the memory footprint of one stack frame?</span>
+<span class="font-label-md text-label-md">Resolved at 10:09</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= RIGHT COLUMN: QUICK ACTIONS & NEXT QUIZ (~340px) ================= -->
+<section class="col-span-12 xl:col-span-4 lg:col-span-12 flex flex-col gap-space-md">
+<!-- Master Class Controls -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold tracking-tight">Hall Interactivity</h3>
+<span class="font-label-md text-label-md text-primary font-medium">1-Click Triggers</span>
+</div>
+<!-- 1-Click Action Buttons -->
+<div class="flex flex-col gap-2.5">
+<!-- Instant Quiz Button -->
+<button class="w-full h-12 px-space-md rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-between shadow-sm transition-all active:scale-[0.99]">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span>Launch Rapid Quiz</span>
+</div>
+<span class="font-label-md text-label-md bg-white/20 px-2 py-0.5 rounded text-white font-mono">⌘K</span>
+</button>
+<!-- Pulse Check 3-Option -->
+<button class="w-full h-12 px-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-between transition-colors">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-primary">stacked_bar_chart</span>
+<span>Broadcast 3-Way Confidence Poll</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">chevron_right</span>
+</button>
+<!-- Project Live Questions -->
+<button class="w-full h-12 px-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-between transition-colors">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary">desktop_windows</span>
+<span>Mirror Questions on Hall Display</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- AI Suggested Quiz Card (Ready to Fire) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden flex flex-col gap-space-sm">
+<!-- Background decorative glow -->
+<div class="absolute -right-8 -top-8 w-28 h-28 bg-tertiary-fixed rounded-full blur-2xl pointer-events-none opacity-40"></div>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-semibold">
+<span>✦ AI Next Concept Check</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Suggested now</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">
+            "Which stack operation occurs when a recursive function reaches its base case?"
+          </p>
+<!-- Options Preview Matrix -->
+<div class="flex flex-col gap-1.5 my-1">
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<span>A) Push frame to stack top</span>
+<span class="text-outline-variant font-label-md">Incorrect</span>
+</div>
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-secondary-container text-on-secondary-fixed font-body-sm text-body-sm font-medium">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span>B) Pop frame &amp; return value</span>
+</span>
+<span class="font-label-md text-label-md uppercase font-bold text-secondary">Correct key</span>
+</div>
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<span>C) Allocate additional heap pointer</span>
+<span class="text-outline-variant font-label-md">Incorrect</span>
+</div>
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<span>D) Clear whole call stack</span>
+<span class="text-outline-variant font-label-md">Incorrect</span>
+</div>
+</div>
+<!-- Launch CTA -->
+<button class="w-full mt-1 py-3 px-space-md rounded-xl bg-tertiary hover:bg-tertiary-container text-on-tertiary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 shadow-sm transition-all">
+<span>Launch this Question (30s Timer)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Session Auxiliary Metrics -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm grid grid-cols-2 gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Avg Latency</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tabular-nums">48 ms</span>
+<span class="font-body-sm text-body-sm text-primary flex items-center gap-0.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">wifi</span> Local peer mesh
+            </span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Participation</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tabular-nums">91.4%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">35 of 38 enrolled</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<script>
+  function triggerPulseFeedback(button) {
+    const originalText = button.innerHTML;
+    button.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Broadcasting to Devices...</span>';
+    button.classList.add('bg-primary-container', 'text-on-primary');
+    setTimeout(() => {
+      button.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span><span>Pulse Requested!</span>';
+      setTimeout(() => {
+        button.innerHTML = originalText;
+        button.classList.remove('bg-primary-container', 'text-on-primary');
+      }, 2000);
+    }, 900);
+  }
+
+  function resetPulse(button) {
+    button.innerText = 'Resetting...';
+    setTimeout(() => {
+      button.innerText = 'Reset';
+    }, 800);
+  }
+
+  function dismissCard(button) {
+    const card = button.closest('article');
+    if (card) {
+      card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(-10px)';
+      setTimeout(() => {
+        card.remove();
+      }, 300);
+    }
+  }
+
+  function toggleAnsweredList(element) {
+    const list = document.getElementById('answered-list');
+    const chevron = document.getElementById('answered-chevron');
+    if (list.classList.contains('hidden')) {
+      list.classList.remove('hidden');
+      list.classList.add('flex');
+      chevron.style.transform = 'rotate(180deg)';
+    } else {
+      list.classList.add('hidden');
+      list.classList.remove('flex');
+      chevron.style.transform = 'rotate(0deg)';
+    }
+  }
+</script></main></div></body></html>

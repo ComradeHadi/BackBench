@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backbench talks only to the lecturer's laptop on the local network, by IP address, over plain
+    HTTP/WebSocket (there is no internet and no certificate authority in a lecture hall). Android
+    cannot whitelist IP ranges, so cleartext is allowed for the app. The app never contacts the internet.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

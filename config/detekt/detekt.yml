@@ -1,0 +1,47 @@
+# Backbench detekt configuration: defaults plus a few adjustments for Compose and KMP.
+complexity:
+  LongParameterList:
+    functionThreshold: 8
+    # Screens take one "commands" holder instead of a dozen lambdas; those holders and the
+    # composition-root service bundle are allowed more constructor parameters.
+    constructorThreshold: 13
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']
+  LongMethod:
+    threshold: 80
+    ignoreAnnotated: ['Composable']
+    excludes: ['**/test/**', '**/*Test/**']
+  CyclomaticComplexMethod:
+    ignoreSimpleWhenEntries: true
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    thresholdInFiles: 25
+    thresholdInClasses: 25
+    thresholdInInterfaces: 25
+    thresholdInObjects: 25
+  LargeClass:
+    threshold: 400
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+  # A Compose file is named after its main composable (QuizBuilderScreen.kt), even when it also
+  # declares the small commands class that belongs to it; this rule only counts classes.
+  MatchingDeclarationName:
+    active: false
+
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreAnnotated: ['Composable', 'Preview']
+    ignoreNamedArgument: true
+    excludes: ['**/test/**', '**/*Test/**', '**/theme/**']
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+  ReturnCount:
+    max: 4
+  MaxLineLength:
+    maxLineLength: 140
+  WildcardImport:
+    active: true

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#e5deff", "surface-container-low": "#191c21", "primary-container": "#4fb39a", "secondary-container": "#c58311", "on-secondary": "#452b00", "on-primary-fixed-variant": "#005142", "inverse-primary": "#006b58", "secondary-fixed": "#ffddb5", "primary-fixed": "#92f5d9", "on-secondary-fixed": "#2a1800", "error-container": "#93000a", "on-tertiary-fixed-variant": "#4633a2", "tertiary": "#c8bfff", "on-primary-container": "#004135", "tertiary-container": "#a394ff", "secondary": "#ffb956", "on-error": "#690005", "tertiary-fixed-dim": "#c8bfff", "on-surface": "#e1e2e9", "surface-dim": "#101418", "inverse-on-surface": "#2e3036", "on-secondary-fixed-variant": "#633f00", "secondary-fixed-dim": "#ffb956", "surface-bright": "#36393f", "on-primary-fixed": "#002019", "surface": "#101418", "on-tertiary-fixed": "#1a0064", "outline-variant": "#3e4945", "on-primary": "#00382d", "error": "#ffb4ab", "surface-variant": "#32353a", "surface-container": "#1d2025", "primary-fixed-dim": "#76d8be", "on-tertiary": "#2e148c", "outline": "#87938e", "on-background": "#e1e2e9", "primary": "#76d8be", "on-secondary-container": "#3d2500", "background": "#101418", "on-surface-variant": "#bdc9c4", "on-error-container": "#ffdad6", "on-tertiary-container": "#372194", "surface-container-lowest": "#0b0e13", "surface-container-highest": "#32353a", "inverse-surface": "#e1e2e9", "surface-tint": "#76d8be", "surface-container-high": "#272a2f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "space-xl": "1.75rem", "space-lg": "1.25rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": ["Newsreader"], "body-lg": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Newsreader"], "body-md": ["Inter"], "headline-lg": ["Newsreader"], "headline-md": ["Newsreader"] }, "fontSize": { "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "500" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-sm": ["19px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #101418; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.35)]"><div class="h-24 px-margin flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-h-[44px]"><img alt="Backbench Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDh-vcliRSj4EouYPqVlXo6DMf7_EZ9AQte3jNK8Lj0zx05EqyumYZGpyr12etklYNoGdYI5QJ-HklpRAEAad0DTAIXA0T3iXlHLnss1DNsu0xVpA8K4rAWURncHHXRtmfs-tjjcTrC7ndiTF7ZgwYv7CHsV8ycNoOJomBMuBHB__Lqlc_Tdkql2He-2NeVaHD7_KdyMg3WAnN-I14fKtBo_BcrMyjD6hvQx6UUUnM99A"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-medium">Backbench</span></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-variant/40 text-on-surface text-label-md font-label-md"><span class="material-symbols-outlined text-[15px] text-on-surface-variant">lock</span><span>Anonymous</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center"><div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-surface-container-high/80 text-on-surface-variant text-label-sm font-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span>Connected to Dr. Ruiz's laptop</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full max-w-[480px] mx-auto px-margin pt-24 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 gap-space-lg">
+<!-- Lecture Title & Subtitle Context -->
+<div class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Lecture Recap</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary text-label-sm font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+        Archived
+      </span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-label-md font-label-md">
+<span>CS 204 · Data Structures</span>
+<span>•</span>
+<span class="text-on-surface">Shared by Dr. Ruiz</span>
+</div>
+</div>
+<!-- Header Card (Lecture Summary Meta) -->
+<div class="bg-surface-container rounded-2xl p-space-md shadow-md flex flex-col gap-space-sm relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-36 h-36 rounded-full bg-primary/5 pointer-events-none blur-2xl"></div>
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight">Recursion &amp; the Call Stack</span>
+<p class="font-label-md text-label-md text-on-surface-variant">Oct 24, 2024 · 50 min lecture · 38 classmates</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</div>
+</div>
+<!-- Mini lecture pulse sparkline representation -->
+<div class="mt-2 pt-3 bg-surface-container-low/70 rounded-xl p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">waves</span>
+<span>Class Engagement</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface text-label-sm font-label-sm">
+<span class="text-primary font-bold">94%</span>
+<span class="text-on-surface-variant">stayed connected</span>
+</div>
+</div>
+</div>
+<!-- AI Key Takeaways Card (Warm Nocturnal Violet) -->
+<div class="bg-surface-container-high/90 rounded-2xl p-space-md shadow-lg relative overflow-hidden">
+<div class="absolute -left-12 -top-12 w-40 h-40 rounded-full bg-tertiary/10 pointer-events-none blur-3xl"></div>
+<div class="flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-tertiary text-[18px]">auto_awesome</span>
+<span class="font-label-lg text-label-lg text-tertiary tracking-wide uppercase">AI Key Takeaways</span>
+</div>
+<ul class="flex flex-col gap-3.5">
+<li class="flex items-start gap-3">
+<div class="w-5 h-5 rounded-full bg-tertiary/15 text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-label-sm text-[10px]">1</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+          Every recursive call pushes a stack frame containing local variables and return address.
+        </p>
+</li>
+<li class="flex items-start gap-3">
+<div class="w-5 h-5 rounded-full bg-tertiary/15 text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-label-sm text-[10px]">2</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+          Base cases are essential to unwind the call stack and prevent memory exhaustion (<code class="text-secondary font-mono text-label-sm px-1.5 py-0.5 rounded bg-surface-container-lowest">StackOverflowError</code>).
+        </p>
+</li>
+<li class="flex items-start gap-3">
+<div class="w-5 h-5 rounded-full bg-tertiary/15 text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-label-sm text-[10px]">3</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+          Tail recursion can be optimized by compilers into iterative loops when supported.
+        </p>
+</li>
+</ul>
+</div>
+<!-- Questions Answered in Class -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Answered in Class</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 cleared</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Question 1 -->
+<div class="bg-surface-container rounded-2xl p-space-md flex flex-col gap-2 shadow-sm">
+<div class="flex items-start justify-between gap-3">
+<p class="font-body-md text-body-md text-on-surface font-medium flex-1">
+            Why does recursion need a base case?
+          </p>
+<div class="flex items-center gap-1 text-primary shrink-0 bg-primary/10 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px]">check_circle</span>
+<span class="font-label-sm text-label-sm">Resolved</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant text-label-sm font-label-sm pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary">arrow_upward</span>
+<span>14 upvotes</span>
+</div>
+<span>Addressed at 10:24 AM</span>
+</div>
+</div>
+<!-- Question 2 (User's Question) -->
+<div class="bg-surface-container rounded-2xl p-space-md flex flex-col gap-2 shadow-sm relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-start justify-between gap-3">
+<p class="font-body-md text-body-md text-on-surface font-medium flex-1">
+            Does each recursive call duplicate the array in memory?
+          </p>
+<div class="flex items-center gap-1 text-primary shrink-0 bg-primary/10 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px]">check_circle</span>
+<span class="font-label-sm text-label-sm">Resolved</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant text-label-sm font-label-sm pt-1">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[12px]">sell</span>
+              You asked this
+            </span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">arrow_upward</span>
+<span>12</span>
+</div>
+</div>
+<span>Addressed at 10:38 AM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Your Quiz Performance Section -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Your Quiz Performance</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Class Average: 72%</span>
+</div>
+<div class="bg-surface-container rounded-2xl p-space-md flex flex-col gap-space-md shadow-sm">
+<!-- Progress Bar & Score -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">2 of 3 correct</span>
+<span class="font-label-md text-label-md text-primary font-semibold">67% Score</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 66.6%;"></div>
+</div>
+</div>
+<!-- Expandable Accordion for Missed Question -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden transition-all duration-200" id="quiz-accordion">
+<button aria-expanded="false" class="w-full p-3.5 flex items-center justify-between text-left gap-2 focus:outline-none" id="accordion-trigger" type="button">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-5 h-5 rounded-full bg-error-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</span>
+<span class="font-body-md text-body-md text-on-surface truncate">Question 2: Memory complexity of binary recursion</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 text-[20px] shrink-0" id="accordion-chevron">expand_more</span>
+</button>
+<div class="hidden px-3.5 pb-3.5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t-0" id="accordion-content">
+<div class="p-3 rounded-lg bg-surface-container-highest/60 text-on-surface text-label-md font-label-md flex flex-col gap-1.5">
+<span class="text-error font-medium">Your answer: O(n)</span>
+<span class="text-primary font-medium">Correct answer: O(log n)</span>
+<p class="text-on-surface-variant text-label-sm font-label-sm mt-1 leading-normal">
+              Because tree depth is O(log n), stack memory holds at most log n frames concurrently before popping. The auxiliary call stack scales with the height of the tree, not its total node count.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Personalized Gentle Reassurance Footer Card -->
+<div class="bg-surface-container rounded-2xl p-space-md shadow-md flex flex-col gap-space-md relative overflow-hidden">
+<!-- Amber accent bar on left edge created cleanly with positioning -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary"></div>
+<div class="pl-2 flex flex-col gap-1">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[18px]">sentiment_calm</span>
+<span class="font-label-md text-label-md font-semibold">Gentle Follow-up</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug mt-1">
+        You signalled lost during <span class="font-semibold text-secondary">"Stack frames"</span>. Dr. Ruiz added a 2-minute visual diagram to help review.
+      </p>
+</div>
+<div class="pl-2">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-secondary-container text-on-secondary font-label-lg text-label-lg font-semibold shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>Review 2-min breakdown</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive accordion logic for the missed quiz question
+  const trigger = document.getElementById('accordion-trigger');
+  const content = document.getElementById('accordion-content');
+  const chevron = document.getElementById('accordion-chevron');
+
+  if (trigger && content && chevron) {
+    trigger.addEventListener('click', () => {
+      const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+      trigger.setAttribute('aria-expanded', !isExpanded);
+      if (isExpanded) {
+        content.classList.add('hidden');
+        chevron.style.transform = 'rotate(0deg)';
+      } else {
+        content.classList.remove('hidden');
+        chevron.style.transform = 'rotate(180deg)';
+      }
+    });
+  }
+
+  // Update App Shell bottom navigation state to reflect active 'Recap' tab
+  const recapTab = document.querySelector('nav a[data-path="recap"]');
+  if (recapTab) {
+    document.querySelectorAll('nav a').forEach(a => {
+      a.classList.remove('text-primary', 'font-semibold');
+      a.classList.add('text-on-surface-variant');
+      const icon = a.querySelector('.material-symbols-outlined');
+      if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+    });
+    recapTab.classList.remove('text-on-surface-variant');
+    recapTab.classList.add('text-primary', 'font-semibold');
+    const recapIcon = recapTab.querySelector('.material-symbols-outlined');
+    if (recapIcon) {
+      recapIcon.style.fontVariationSettings = "'FILL' 1";
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.4)]" data-active-classes="text-primary font-semibold"><div class="max-w-[480px] mx-auto flex items-center justify-around h-20 px-space-sm"><a class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="class" href="#"><span class="material-symbols-outlined text-[24px]">co_present</span><span class="font-label-sm text-label-sm">Class</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="questions" href="#"><span class="material-symbols-outlined text-[24px]">forum</span><span class="font-label-sm text-label-sm">Questions</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[64px] min-h-[48px] px-space-sm transition-colors text-primary font-semibold" data-path="recap" href="#"><span class="material-symbols-outlined text-[24px]">auto_awesome</span><span class="font-label-sm text-label-sm">Recap</span></a></div></nav></body></html>

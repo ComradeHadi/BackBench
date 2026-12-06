@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backbench Mini Monitor (Always-on-top Widget)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: '#1F6F5C',
+            'brand-dark': '#165345',
+            'brand-light': '#E8F3F0',
+            paper: '#F7F5F0',
+            ink: '#1C1F26',
+            'ink-muted': '#5B6170',
+            amber: '#F2A93B',
+            coral: '#E5604D',
+            violet: '#6E5BD9',
+            'violet-subtle': '#F2F0FC',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      user-select: none;
+    }
+  </style>
+</head>
+<body class="bg-[#121316] w-screen h-screen overflow-hidden flex items-center justify-center p-8 relative">
+
+  <!-- BACKGROUND: SIMULATED FULLSCREEN SLIDE PRESENTATION (BLURRED LECTURE DECK) -->
+  <div class="absolute inset-0 w-full h-full overflow-hidden flex flex-col justify-between p-12 bg-gradient-to-br from-[#242832] via-[#1A1D24] to-[#12141A] filter blur-[2px] opacity-75">
+    <div class="flex items-center justify-between border-b border-white/10 pb-4">
+      <div class="text-white/60 text-lg font-mono">CS 204: Data Structures & Algorithms</div>
+      <div class="text-white/40 text-sm font-mono">Slide 14 / 36</div>
+    </div>
+    
+    <div class="max-w-4xl space-y-6 my-auto">
+      <div class="text-emerald-400 font-mono text-sm tracking-wider uppercase">Section 3.2 · Memory Allocation</div>
+      <h1 class="text-5xl font-serif text-white font-medium tracking-tight">Call Stack Unwinding & Activation Records</h1>
+      <p class="text-white/70 text-lg leading-relaxed max-w-2xl font-sans">
+        When a recursive subroutine reaches the base condition, no further stack frames are allocated. The runtime halts descending branches and begins popping frames in LIFO order...
+      </p>
+      
+      <!-- Slide diagram placeholder -->
+      <div class="bg-white/5 border border-white/10 rounded-xl p-6 flex items-center gap-8 w-fit">
+        <div class="w-48 h-32 rounded-lg bg-white/10 flex flex-col items-center justify-center text-xs font-mono text-white/50 border border-white/10">
+          [ Frame 3: fact(1) ]<br>
+          [ Frame 2: fact(2) ]<br>
+          [ Frame 1: fact(3) ]
+        </div>
+        <div class="text-sm text-white/80 space-y-1 font-mono">
+          <div>SP → 0x7FFEE32A4010</div>
+          <div>FP → 0x7FFEE32A4080</div>
+          <div class="text-emerald-400 font-semibold">Base case condition: n == 1 → Return 1</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between text-xs text-white/40 border-t border-white/10 pt-4">
+      <span>Prof. Elena Ruiz · Department of Computer Science</span>
+      <span>Keynote Presentation · Full Screen Mode (Auditorium Display 1)</span>
+    </div>
+  </div>
+
+  <!-- FLOATING MINI MONITOR WIDGET (300x180 ALWAYS-ON-TOP DESKTOP WIDGET) -->
+  <div class="relative z-50 w-[320px] rounded-2xl bg-[#FFFFFF] shadow-[0_20px_50px_rgba(0,0,0,0.5),0_0_0_1px_rgba(0,0,0,0.08)] overflow-hidden border border-[#E8E6DF] transition-all duration-200">
+    
+    <!-- MINIMAL WIDGET HEADER / DRAGGABLE GRAB BAR -->
+    <div class="h-9 px-3 bg-[#F7F5F0] border-b border-[#E8E6DF] flex items-center justify-between cursor-move">
+      <!-- Drag handle grip & App identity -->
+      <div class="flex items-center gap-2">
+        <div class="flex items-center gap-0.5 text-[#A0A4B0]">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="8" cy="8" r="1.8"/>
+            <circle cx="16" cy="8" r="1.8"/>
+            <circle cx="8" cy="14" r="1.8"/>
+            <circle cx="16" cy="14" r="1.8"/>
+            <circle cx="8" cy="20" r="1.8"/>
+            <circle cx="16" cy="20" r="1.8"/>
+          </svg>
+        </div>
+        <span class="text-xs font-semibold text-[#1C1F26] tracking-tight">Backbench Mini</span>
+        <span class="inline-flex items-center gap-1 text-[10px] font-mono px-1.5 py-0.5 rounded bg-white text-[#1F6F5C] border border-[#E2DFD8] font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#1F6F5C] animate-pulse"></span>
+          LIVE
+        </span>
+      </div>
+
+      <!-- Right controls: Pin state, minimize, close -->
+      <div class="flex items-center gap-1 text-[#8C91A0]">
+        <button title="Always on Top (Locked)" class="w-5 h-5 flex items-center justify-center rounded hover:bg-black/5 text-[#1F6F5C]">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M16 12V4h1V2H7v2h1v8l-2 2v2h5.2v6h1.6v-6H18v-2l-2-2z"/>
+          </svg>
+        </button>
+        <button title="Close widget" class="w-5 h-5 flex items-center justify-center rounded hover:bg-black/5 text-[#5B6170] hover:text-[#1C1F26]">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- WIDGET BODY (24% LOST METER + 3 NEW QUESTIONS + TOP QUESTION TRUNCATED) -->
+    <div class="p-3.5 space-y-3">
+      
+      <!-- TOP ROW: COMPACT METER + QUESTIONS COUNT -->
+      <div class="flex items-center justify-between gap-3">
+        
+        <!-- COMPACT SEMICIRCULAR LOST GAUGE -->
+        <div class="flex items-center gap-2.5">
+          <div class="relative w-12 h-12 flex items-center justify-center">
+            <svg class="w-12 h-12 transform -rotate-90" viewBox="0 0 36 36">
+              <!-- Background circle -->
+              <path class="text-[#EFECE6]" stroke-width="3.5" stroke="currentColor" fill="none"
+                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <!-- Amber progress stroke (24%) -->
+              <path class="text-[#F2A93B]" stroke-dasharray="24, 100" stroke-linecap="round" stroke-width="3.5" stroke="currentColor" fill="none"
+                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center leading-none text-center">
+              <span class="text-[12px] font-bold text-[#1C1F26] font-mono tracking-tighter">24%</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col">
+            <div class="flex items-center gap-1">
+              <span class="text-[13px] font-bold text-[#1C1F26]">Lost meter</span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#F2A93B]"></span>
+            </div>
+            <span class="text-[11px] text-[#5B6170] font-medium">9 of 38 students confused</span>
+          </div>
+        </div>
+
+        <!-- NEW QUESTIONS BADGE -->
+        <div class="bg-[#F2F0FC] border border-[#6E5BD9]/20 rounded-xl px-2.5 py-1.5 flex flex-col items-end">
+          <div class="flex items-center gap-1 text-[#6E5BD9] font-bold text-[12px]">
+            <span>✦</span>
+            <span>3 new</span>
+          </div>
+          <span class="text-[10px] text-[#6E5BD9]/80 font-medium">8 in queue</span>
+        </div>
+
+      </div>
+
+      <!-- MIDDLE ROW: TOP QUESTION TRUNCATED TO ONE LINE -->
+      <div class="bg-[#F7F5F0] hover:bg-[#F2EFE8] transition-colors rounded-xl p-2.5 border border-[#E8E6DF] group cursor-pointer">
+        <div class="flex items-center justify-between text-[10px] text-[#5B6170] mb-0.5">
+          <span class="font-semibold text-[#6E5BD9] flex items-center gap-1">
+            <span>✦ Clustered (14 ask)</span>
+          </span>
+          <span class="font-mono text-[#1F6F5C] font-semibold">▲ 14 votes</span>
+        </div>
+        <div class="text-[12px] font-medium text-[#1C1F26] truncate" title="Why does recursion cause stack overflow if base case is missing?">
+          "Why does recursion cause stack overflow if base case is missing?"
+        </div>
+      </div>
+
+      <!-- BOTTOM ROW: TWO COMPACT ACTION BUTTONS -->
+      <div class="flex items-center gap-2 pt-0.5">
+        
+        <!-- OPEN BACKBENCH FULL APP BUTTON -->
+        <button class="flex-1 h-8 rounded-lg bg-[#F7F5F0] hover:bg-[#EFECE6] active:bg-[#E8E4DD] text-[#1C1F26] border border-[#E2DFD8] text-[11px] font-semibold flex items-center justify-center gap-1.5 transition-all">
+          <svg class="w-3.5 h-3.5 text-[#1F6F5C]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+          </svg>
+          <span>Open Backbench</span>
+          <span class="text-[9px] text-[#7A8090] font-mono">⌘B</span>
+        </button>
+
+        <!-- LAUNCH PULSE CHECK BUTTON -->
+        <button class="flex-1 h-8 rounded-lg bg-[#1F6F5C] hover:bg-[#165345] active:bg-[#114237] text-white text-[11px] font-semibold flex items-center justify-center gap-1.5 shadow-sm transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+          <span>Pulse Check</span>
+          <span class="text-[9px] text-white/70 font-mono">⌘K</span>
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- ULTRA-THIN BOTTOM STATUS INFO -->
+    <div class="px-3 py-1 bg-[#FDFBF7] border-t border-[#E8E6DF] flex items-center justify-between text-[10px] text-[#7A8090] font-mono">
+      <span>192.168.0.12 · 48ms</span>
+      <span class="text-[#1F6F5C] font-sans font-medium flex items-center gap-1">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#1F6F5C]"></span>
+        38 phones synced
+      </span>
+    </div>
+
+  </div>
+
+</body>
+</html>

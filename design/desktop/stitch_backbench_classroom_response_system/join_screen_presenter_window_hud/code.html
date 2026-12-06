@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"outline-variant":"#bec9c4","background":"#f9f9ff","surface-container-low":"#f2f3fd","on-background":"#191c22","outline":"#6f7975","on-primary-fixed-variant":"#005141","surface-container-lowest":"#ffffff","surface-container-highest":"#e0e2ec","surface-container":"#ecedf7","on-surface-variant":"#3f4945","secondary":"#585e6d","on-secondary-container":"#5d6272","surface-container-high":"#e6e8f1","on-secondary-fixed":"#151c28","on-primary-fixed":"#002019","on-error":"#ffffff","on-primary":"#ffffff","surface-dim":"#d8d9e3","on-secondary-fixed-variant":"#414755","on-tertiary":"#ffffff","primary-container":"#1f6f5c","primary-fixed-dim":"#8ad5be","tertiary-fixed":"#e5deff","secondary-fixed-dim":"#c1c6d8","on-error-container":"#93000a","inverse-on-surface":"#eff0fa","tertiary-fixed-dim":"#c8bfff","error":"#ba1a1a","on-tertiary-fixed":"#190064","surface-bright":"#f9f9ff","secondary-fixed":"#dde2f4","primary":"#005645","tertiary-container":"#624ecc","error-container":"#ffdad6","inverse-primary":"#8ad5be","surface-variant":"#e0e2ec","inverse-surface":"#2d3038","on-tertiary-container":"#e2dbff","secondary-container":"#dadff1","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#452dae","on-surface":"#191c22","surface":"#f9f9ff","tertiary":"#4933b3","on-primary-container":"#a3efd7","surface-tint":"#186a57","primary-fixed":"#a5f2d9"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","space-sm":"0.5rem","margin":"1.5rem","margin-wide":"2rem","gutter-compact":"0.75rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-lg":"1.5rem"},"fontFamily":{"stat-metric":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"headline-md":["Newsreader"],"headline-lg":["Newsreader"],"display-lg":["Newsreader"],"headline-sm":["Newsreader"],"body-sm":["Inter"],"label-md":["Inter"]},"fontSize":{"stat-metric":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"2rem","fontWeight":"500"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.015em","fontWeight":"400"}],"display-lg":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.02em","fontWeight":"400"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"500"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","fontWeight":"400"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.03em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased" style="background-color: #F7F5F0; min-height: 100vh; overflow-x: hidden;"><main class="relative w-full min-h-screen text-on-surface antialiased p-6 md:p-12 flex flex-col justify-between select-none" style="background-color: #F7F5F0;">
+<!-- Ambient subtle decorative glows -->
+<div class="absolute -top-24 -left-24 w-[36rem] h-[36rem] rounded-full pointer-events-none opacity-40 blur-3xl" style="background: radial-gradient(circle, rgba(165,242,217,0.35) 0%, rgba(247,245,240,0) 70%);"></div>
+<div class="absolute top-1/4 right-0 w-[40rem] h-[40rem] rounded-full pointer-events-none opacity-30 blur-3xl" style="background: radial-gradient(circle, rgba(218,223,241,0.5) 0%, rgba(247,245,240,0) 70%);"></div>
+<!-- Top bar metadata: clean second-display auditorial header with Projector native info -->
+<div class="relative z-10 w-full flex items-center justify-between pb-6 border-b border-black/5">
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 shadow-sm border border-black/5">
+<img alt="Backbench Logo" class="h-5 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDq9tp73HvVIOQogC--z1Nx0ExY7iZvE8Hh43OPUNTOjLa7z1Ig5XrCIDlRCAwEClr2OwAfbm0sNLyhG9gVqhULJdem-BIeqDXmaDxbr0IY0r35RjadHsNrhy54q_D-R58TI9i8ytkmU5vH8o_wXB0dTmhoOqXkavdO4RYWn6LVxs3UttAlShviySRcTEYQ_AyzqOLVm77Uvx3vkyuOSlEGTz-d-1M5qxL6yK04JQu8jA"/>
+<span class="font-semibold text-sm tracking-tight text-on-surface font-headline-sm">CS 204 · Data Structures</span>
+</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-white/60 border border-black/5 text-on-surface-variant font-label-md text-xs uppercase tracking-wider font-semibold">
+        Auditorium B · East Wing
+      </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white shadow-sm border border-black/5 text-primary font-label-md text-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Direct Local Grid Active
+      </span>
+</div>
+<!-- Display 2 Indicator -->
+<div class="flex items-center gap-3">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/80 border border-black/5 shadow-sm text-xs font-medium text-on-surface-variant font-mono">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span>Display 2 (Projector) · 1920×1080 Native 60Hz</span>
+</div>
+<div class="text-right text-on-surface-variant font-label-md text-xs tracking-wide hidden sm:block">
+        Lecture Session <span class="font-semibold text-on-surface">#08</span> · Spring Term
+      </div>
+</div>
+</div>
+<!-- Main Presentation Canvas Grid (Left: Large QR, Right: Join instructions) -->
+<div class="relative z-10 w-full my-auto py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center max-w-7xl mx-auto">
+<!-- Left Half: Huge Crisp High-Contrast QR Code Card -->
+<div class="lg:col-span-5 flex flex-col items-center">
+<div class="w-full max-w-[440px] bg-white p-7 rounded-[28px] shadow-xl border border-black/5 flex flex-col items-center">
+<div class="relative p-5 bg-[#F9F9FF] rounded-2xl flex items-center justify-center border border-black/5 shadow-inner">
+<svg class="w-72 h-72 md:w-80 md:h-80" fill="none" viewbox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#005645" height="64" rx="8" width="64" x="16" y="16"></rect>
+<rect fill="#ffffff" height="40" rx="4" width="40" x="28" y="28"></rect>
+<rect fill="#005645" height="20" rx="2" width="20" x="38" y="38"></rect>
+<rect fill="#005645" height="64" rx="8" width="64" x="160" y="16"></rect>
+<rect fill="#ffffff" height="40" rx="4" width="40" x="172" y="28"></rect>
+<rect fill="#005645" height="20" rx="2" width="20" x="182" y="38"></rect>
+<rect fill="#005645" height="64" rx="8" width="64" x="16" y="160"></rect>
+<rect fill="#ffffff" height="40" rx="4" width="40" x="28" y="172"></rect>
+<rect fill="#005645" height="20" rx="2" width="20" x="38" y="182"></rect>
+<path d="M96 20h12v12H96zM116 20h12v24h-12zM136 20h12v12h-12zM96 40h12v12H96zM136 40h12v24h-12zM96 60h24v12H96zM20 96h12v24H20zM40 96h24v12H40zM72 96h12v12H72zM96 96h20v20H96zM128 96h24v12h-24zM160 96h12v24h-12zM180 96h20v12h-20zM208 96h16v32h-16zM40 116h16v24H40zM72 116h24v12H72zM128 116h16v20h-16zM180 116h12v20h-12zM20 136h12v12H20zM72 136h12v24H72zM96 132h24v12H96zM148 132h24v24h-24zM208 140h16v12h-16zM96 160h16v20H96zM120 160h20v12h-20zM160 160h20v20h-20zM188 160h16v12h-16zM212 160h12v32h-12zM120 180h16v20h-16zM144 180h12v32h-12zM188 180h16v24h-16zM96 200h24v20H96zM168 200h12v20h-12zM208 200h16v20h-16z" fill="#191c22"></path>
+<rect fill="#005645" height="36" rx="6" width="36" x="102" y="102"></rect>
+<path d="M112 120h16M120 112v16" stroke="#a5f2d9" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<!-- Instant Scan Chip -->
+<span class="absolute -bottom-3 px-4 py-1 rounded-full bg-primary text-white font-label-md text-xs font-semibold tracking-widest uppercase shadow-md flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">qr_code_scanner</span>
+            Instant Scan
+          </span>
+</div>
+<!-- Connect to: Backbench-Hall-B offline banner -->
+<div class="w-full mt-6 pt-3.5 pb-3 px-4 bg-[#ECEDF7] rounded-xl flex flex-col gap-1 items-center text-center border border-black/5">
+<span class="font-label-md text-xs uppercase tracking-wider text-on-surface-variant font-semibold">Local Network Signal</span>
+<span class="font-stat-metric text-on-surface text-base md:text-lg font-bold tracking-tight">
+            Connect to: <span class="text-primary font-mono">Backbench-Hall-B</span>
+</span>
+<span class="text-xs text-on-surface-variant">Isolated offline subnet · No credentials required</span>
+</div>
+</div>
+</div>
+<!-- Right Half: Presentation Details -->
+<div class="lg:col-span-7 flex flex-col justify-center space-y-6 lg:pl-4">
+<div>
+<div class="inline-flex items-center gap-2 mb-2 text-primary font-label-lg text-xs uppercase tracking-widest font-semibold">
+<span class="material-symbols-outlined text-[18px]">cell_tower</span>
+          Real-time In-Room Synchrony
+        </div>
+<h1 class="font-headline-lg text-[56px] text-on-background font-normal tracking-tight leading-none mb-3 font-serif">
+          Join the class
+        </h1>
+<p class="font-body-lg text-lg text-on-surface-variant max-w-xl leading-relaxed">
+          No app download, software setup, or account registration required. Open your camera app or browser to participate instantly.
+        </p>
+</div>
+<div class="space-y-4">
+<!-- Monospace URL Card -->
+<div class="bg-white rounded-2xl p-5 shadow-sm border border-black/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 text-xs text-on-surface-variant uppercase tracking-wider font-semibold mb-1">
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center text-xs font-bold">1</span>
+<span>Type Browser Address</span>
+</div>
+<div class="text-2xl md:text-3xl text-on-surface font-semibold tracking-tight font-mono select-all text-primary">
+              http://192.168.0.12:8080
+            </div>
+</div>
+<button class="self-start sm:self-center px-4 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-label-md text-sm flex items-center gap-2 cursor-pointer border border-black/5" onclick="navigator.clipboard.writeText('http://192.168.0.12:8080')">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy URL</span>
+</button>
+</div>
+<!-- Room Code Card -->
+<div class="bg-white rounded-2xl p-5 shadow-sm border border-black/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 text-xs text-on-surface-variant uppercase tracking-wider font-semibold mb-1">
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center text-xs font-bold">2</span>
+<span>Enter Room Code</span>
+</div>
+<div class="text-4xl md:text-5xl text-primary font-bold tracking-widest font-mono">
+              K 7 M - 2 Q X
+            </div>
+</div>
+<div class="flex flex-col items-start sm:items-end">
+<span class="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-300 font-label-md text-xs font-bold uppercase tracking-wider shadow-sm">
+              Active &amp; Open
+            </span>
+<span class="text-xs text-on-surface-variant mt-1.5">Refreshes in 42 mins</span>
+</div>
+</div>
+</div>
+<!-- Live Cohort Counter Pill & Distribution -->
+<div class="pt-2 flex flex-wrap items-center gap-4">
+<div class="inline-flex items-center gap-2.5 px-4 py-2 bg-white shadow-sm border border-black/5 rounded-full">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-600"></span>
+</span>
+<span class="font-stat-metric text-base font-bold text-on-surface">
+<span id="studentCounter">38</span> students joined
+          </span>
+</div>
+<div class="flex items-center gap-3 font-label-md text-xs text-on-surface-variant px-2">
+<span class="flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[15px]">phone_android</span> 24 Android
+          </span>
+<span class="text-gray-300">·</span>
+<span class="flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[15px]">phone_iphone</span> 11 iPhone
+          </span>
+<span class="text-gray-300">·</span>
+<span class="flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[15px]">laptop_mac</span> 3 Laptop
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom metadata bar -->
+<div class="relative z-10 w-full pt-4 flex flex-col sm:flex-row items-center justify-between text-on-surface-variant text-xs border-t border-black/5">
+<div class="flex items-center gap-4">
+<span>Auditorium Canvas: <strong>Full 1440×900 Presenter Surface</strong></span>
+<span>•</span>
+<span>Aspect Ratio: <strong>16:10 Projected</strong></span>
+<span>•</span>
+<span>Subnet Latency: <strong>&lt; 14ms</strong></span>
+</div>
+<div class="flex items-center gap-1.5 mt-2 sm:mt-0">
+<span class="material-symbols-outlined text-[15px] text-primary">verified_user</span>
+<span>Zero-Cloud Local Mesh P2P Active</span>
+</div>
+</div>
+<!-- FLOATING LECTURER CONTROL PALETTE (HUD) -->
+<div class="fixed bottom-6 right-6 z-50 w-[340px] rounded-2xl p-4 shadow-2xl backdrop-blur-xl border border-white/10 text-white flex flex-col gap-3 select-none" style="background-color: rgba(28, 31, 38, 0.94); box-shadow: 0 20px 40px -15px rgba(0,0,0,0.4);">
+<!-- HUD Header -->
+<div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+</span>
+<span class="font-medium text-xs tracking-tight text-white/95">Lecturer Controls <span class="text-white/50 text-[11px]">(Display 1)</span></span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="px-1.5 py-0.5 rounded bg-white/10 text-[10px] font-mono text-emerald-300 font-semibold">Projector Live</span>
+<kbd class="px-1.5 py-0.5 rounded bg-black/40 text-[10px] font-mono text-white/70 border border-white/10">⌘P</kbd>
+</div>
+</div>
+<!-- HUD Action Row -->
+<div class="flex flex-col gap-2">
+<!-- Primary Class Launch Button -->
+<a class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-medium text-xs text-white shadow-lg transition-all hover:brightness-110 cursor-pointer" data-path="live-dashboard" href="#" style="background-color: #1F6F5C;">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[17px]">play_circle</span>
+<span class="font-semibold">Start Class &amp; Launch Live</span>
+</div>
+<kbd class="px-1.5 py-0.5 rounded bg-black/30 text-[10px] font-mono text-white/80 border border-white/10">Space</kbd>
+</a>
+<!-- Secondary HUD Control Buttons -->
+<div class="grid grid-cols-2 gap-2">
+<button class="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-white/80 hover:text-white transition-colors text-[11px] font-medium border border-white/5 cursor-pointer" onclick="const c = document.getElementById('studentCounter'); if(c) c.textContent = parseInt(c.textContent||'38')+1;">
+<span class="material-symbols-outlined text-[13px] text-emerald-400">wifi_tethering</span>
+<span>Test Pulse</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-white/80 hover:text-white transition-colors text-[11px] font-medium border border-white/5 cursor-pointer">
+<span class="material-symbols-outlined text-[13px] text-amber-300">visibility_off</span>
+<span>Blackout (B)</span>
+</button>
+</div>
+</div>
+<!-- HUD Bottom Status Strip -->
+<div class="pt-1 border-t border-white/5 flex items-center justify-between text-[10px] text-white/60 font-mono">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+<span>38 devices connected</span>
+</span>
+<span>Wi-Fi Mesh · 0 lost</span>
+</div>
+</div>
+</main></body></html>
